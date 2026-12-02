@@ -2,28 +2,28 @@ about:
   description: "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
   license: Apache-2.0
   homepage: https://mobyproject.org/
-  head: 54a6e62
+  head: da8c0e4
   archived: false
   latestVersion: "docker-v29.10.1"
   latestRelease: "docker-v29.10.1"
   latestPrerelease: "docker-v29.10.0-rc.2"
-  collectedAt: 2026-12-01T16:02:59Z
+  collectedAt: 2026-12-02T21:51:33Z
 timeline:
   created: 2013-01-18
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-24
   lastRelease: 2026-11-24
   lastPrerelease: 2026-11-12
 popularity:
-  star: 72339
-  watcher: 2840
-  fork: 19394
+  star: 72342
+  watcher: 2842
+  fork: 19395
   release: 330
   contributor: 2372
-  pullRequest: 29702
-  issue: 23736
+  pullRequest: 29712
+  issue: 23739
 language:
-  Go: 12384644
+  Go: 12386962
   Shell: 165939
   Dockerfile: 51826
   PowerShell: 33066
@@ -34,72 +34,72 @@ language:
   C: 5678
   HCL: 4344
   Assembly: 81
-totalBytes: 12708800
+totalBytes: 12711118
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 7
-    mergedPR: 127
-    openPR: 51
-    closedIssue: 10
-    openIssue: 23
-    commit: 240
+    mergedPR: 126
+    openPR: 55
+    closedIssue: 9
+    openIssue: 26
+    commit: 252
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 12
-    mergedPR: 262
-    openPR: 88
-    closedIssue: 29
-    openIssue: 46
-    commit: 597
+    mergedPR: 265
+    openPR: 90
+    closedIssue: 28
+    openIssue: 49
+    commit: 609
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 21
-    mergedPR: 442
-    openPR: 117
-    closedIssue: 51
-    openIssue: 74
-    commit: 999
+    mergedPR: 434
+    openPR: 120
+    closedIssue: 50
+    openIssue: 77
+    commit: 1011
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 39
-    mergedPR: 901
-    openPR: 211
-    closedIssue: 95
-    openIssue: 156
-    commit: 2115
+    mergedPR: 897
+    openPR: 214
+    closedIssue: 94
+    openIssue: 159
+    commit: 2127
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 67
-    mergedPR: 1523
-    openPR: 284
+    mergedPR: 1529
+    openPR: 288
     closedIssue: 221
-    openIssue: 208
-    commit: 3562
+    openIssue: 211
+    commit: 3574
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
-    mergedPR: 3155
-    openPR: 379
-    closedIssue: 547
-    openIssue: 443
-    commit: 8261
+    mergedPR: 3152
+    openPR: 383
+    closedIssue: 546
+    openIssue: 444
+    commit: 8257
 total:
   release: 330
-  mergedPR: 23621
-  openPR: 660
+  mergedPR: 23627
+  openPR: 664
   closedIssue: 20422
-  openIssue: 3314
-  commit: 59673
+  openIssue: 3317
+  commit: 59685
 ---
 path: /home/runner/.x-repo/github.com/moby/moby
-collectedAt: 2026-12-01T16:07:11Z
+collectedAt: 2026-12-02T21:52:08Z
 loc:
   Go:
-    code: 2001434
-    comments: 381833
-    blanks: 282165
-    files: 10885
+    code: 2001535
+    comments: 381856
+    blanks: 282186
+    files: 10887
   Yaml:
     code: 416617
     comments: 1435
@@ -202,8 +202,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 84580
-    blanks: 34183
+    comments: 84586
+    blanks: 34186
     files: 557
   Text:
     code: 0
@@ -211,10 +211,10 @@ loc:
     blanks: 594
     files: 43
 total:
-  code: 2489236
-  comments: 499081
-  blanks: 335123
-  files: 12033
+  code: 2489337
+  comments: 499110
+  blanks: 335147
+  files: 12035
 ---
 date: "2026-11-16"
 repo:
