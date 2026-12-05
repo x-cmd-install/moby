@@ -43,39 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `docker-v29.10.1` (2026-11-24)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 72,345 · **Forks**: 19,378 · **Open issues**: 23,743 · **Contributors**: 2,374
+- **Stars**: 72,350 · **Forks**: 19,379 · **Open issues**: 23,745 · **Contributors**: 2,374
 
 ## Totals (cumulative)
 
-- **Releases**: 330 · **Merged PRs**: 23634 · **Open PRs**: 661 · **Closed issues**: 20424 · **Open issues**: 3319 · **Commits**: 59703
+- **Releases**: 330 · **Merged PRs**: 23635 · **Open PRs**: 668 · **Closed issues**: 20426 · **Open issues**: 3319 · **Commits**: 59705
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 6 | 109 | 51 | 9 | 25 | 270 |
-| last60d | 2026-10-05 | 12 | 269 | 85 | 27 | 51 | 627 |
-| 90d | 2026-09-05 | 18 | 434 | 117 | 50 | 77 | 1029 |
-| last180d | 2026-06-07 | 39 | 902 | 211 | 94 | 161 | 2145 |
-| 360d | 2025-12-09 | 67 | 1534 | 285 | 223 | 212 | 3592 |
-| last720d | 2024-12-14 | 100 | 3151 | 379 | 547 | 446 | 8260 |
-
-## Distribution status
-
-Reported by **89** distros on [repology.org](https://repology.org/project/moby). **11** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `27.5.1` | 🪦 legacy |
-| Debian 14 | `28.5.2` | ⚠️ outdated |
-| Debian 13 | `26.1.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `27.5.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `20.10.25` | ⚠️ outdated |
-| Void | `29.10.1` | ✅ latest |
+| 30d | 2026-11-05 | 6 | 101 | 58 | 8 | 26 | 272 |
+| last60d | 2026-10-06 | 12 | 266 | 90 | 28 | 52 | 629 |
+| 90d | 2026-09-06 | 18 | 435 | 124 | 50 | 77 | 1031 |
+| last180d | 2026-06-08 | 39 | 899 | 217 | 95 | 162 | 2147 |
+| 360d | 2025-12-10 | 67 | 1533 | 290 | 222 | 213 | 3594 |
+| last720d | 2024-12-15 | 100 | 3152 | 386 | 548 | 447 | 8257 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for moby lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:00:21Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:43:18Z._
