@@ -14,11 +14,11 @@ x install moby
 
 ## Code insight
 
-Total: **2,495,807** lines of code across **11263** files in the top 5 languages.
+Total: **2,496,756** lines of code across **11268** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,012,156 | 386,433 | 284,056 | 10929 |
+| Go | 2,013,105 | 386,798 | 284,197 | 10934 |
 | Yaml | 417,406 | 1,435 | 8,606 | 69 |
 | AssemblyGAS | 34,701 | 2,155 | 3,965 | 94 |
 | Json | 9,061 | 0 | 2 | 50 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 72,381 · **Forks**: 19,302 · **Open issues**: 23,758 · **Contributors**: 2,377
+- **Stars**: 72,386 · **Forks**: 19,283 · **Open issues**: 23,759 · **Contributors**: 2,377
 
 ## Totals (cumulative)
 
-- **Releases**: 333 · **Merged PRs**: 23692 · **Open PRs**: 685 · **Closed issues**: 20430 · **Open issues**: 3328 · **Commits**: 59813
+- **Releases**: 333 · **Merged PRs**: 23694 · **Open PRs**: 688 · **Closed issues**: 20430 · **Open issues**: 3329 · **Commits**: 59821
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 5 | 124 | 64 | 10 | 31 | 231 |
-| last60d | 2026-10-15 | 11 | 263 | 97 | 21 | 50 | 582 |
-| 90d | 2026-09-15 | 21 | 445 | 127 | 43 | 73 | 893 |
-| last180d | 2026-06-17 | 39 | 884 | 225 | 93 | 165 | 2045 |
-| 360d | 2025-12-19 | 68 | 1526 | 302 | 212 | 217 | 3537 |
-| last720d | 2024-12-24 | 100 | 3156 | 402 | 544 | 452 | 8260 |
+| 30d | 2026-11-15 | 5 | 125 | 66 | 10 | 30 | 239 |
+| last60d | 2026-10-16 | 11 | 263 | 99 | 21 | 51 | 590 |
+| 90d | 2026-09-16 | 20 | 437 | 129 | 41 | 72 | 901 |
+| last180d | 2026-06-18 | 39 | 874 | 227 | 93 | 165 | 2053 |
+| 360d | 2025-12-20 | 68 | 1528 | 305 | 212 | 217 | 3545 |
+| last720d | 2024-12-25 | 100 | 3158 | 405 | 544 | 453 | 8265 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for moby lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:24:30Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:29:43Z._
