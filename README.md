@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 72,386 · **Forks**: 19,283 · **Open issues**: 23,759 · **Contributors**: 2,377
+- **Stars**: 72,389 · **Forks**: 19,285 · **Open issues**: 23,759 · **Contributors**: 2,377
 
 ## Totals (cumulative)
 
-- **Releases**: 333 · **Merged PRs**: 23694 · **Open PRs**: 688 · **Closed issues**: 20430 · **Open issues**: 3329 · **Commits**: 59821
+- **Releases**: 333 · **Merged PRs**: 23694 · **Open PRs**: 690 · **Closed issues**: 20429 · **Open issues**: 3330 · **Commits**: 59821
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 5 | 125 | 66 | 10 | 30 | 239 |
-| last60d | 2026-10-16 | 11 | 263 | 99 | 21 | 51 | 590 |
-| 90d | 2026-09-16 | 20 | 437 | 129 | 41 | 72 | 901 |
-| last180d | 2026-06-18 | 39 | 874 | 227 | 93 | 165 | 2053 |
-| 360d | 2025-12-20 | 68 | 1528 | 305 | 212 | 217 | 3545 |
-| last720d | 2024-12-25 | 100 | 3158 | 405 | 544 | 453 | 8265 |
+| 30d | 2026-11-16 | 5 | 123 | 68 | 9 | 31 | 239 |
+| last60d | 2026-10-17 | 11 | 263 | 101 | 21 | 52 | 590 |
+| 90d | 2026-09-17 | 20 | 428 | 131 | 40 | 72 | 901 |
+| last180d | 2026-06-19 | 36 | 869 | 228 | 93 | 165 | 2053 |
+| 360d | 2025-12-21 | 68 | 1528 | 307 | 212 | 218 | 3545 |
+| last720d | 2024-12-26 | 100 | 3158 | 407 | 544 | 454 | 8264 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for moby lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:29:43Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:21:03Z._
