@@ -1,12 +1,21 @@
 - repo: aerynos
   srcname: moby
   visiblename: moby
-  version: 29.10.1
+  version: 29.10.2
   origversion: null
   status: newest
   summary: The open-source application container engine
   licenses:
     - Apache-2.0
+- repo: wikidata
+  srcname: Q96276695
+  visiblename: Moby
+  version: 29.10.1
+  origversion: null
+  status: outdated
+  summary: open framework created by Docker to assemble specialized container systems
+  licenses:
+    - Apache License 2.0
 - repo: chimera
   subrepo: user
   srcname: moby
@@ -44,7 +53,7 @@
   subrepo: contrib
   srcname: docker
   visiblename: docker
-  version: 29.10.1
+  version: 29.10.2
   origversion: null
   status: newest
   summary: An open platform for distributed applications for developers and sysadmins
@@ -54,7 +63,7 @@
   subrepo: virtualization
   srcname: app-virtualization/moby
   visiblename: app-virtualization/moby
-  version: 29.10.1
+  version: 29.10.2
   origversion: null
   status: newest
   summary: ship and run any application as a lightweight container
@@ -67,7 +76,7 @@
   visiblename: app-containers/docker
   version: 29.10.1
   origversion: null
-  status: newest
+  status: outdated
   summary: The core functions you need to create Docker images and run Docker containers
   maintainers:
     - williamh@gentoo.org
@@ -188,7 +197,7 @@
   visiblename: app-containers/docker
   version: 29.10.1
   origversion: null
-  status: newest
+  status: outdated
   summary: The core functions you need to create Docker images and run Docker containers
   maintainers:
     - williamh@gentoo.org
@@ -271,7 +280,7 @@
   subrepo: main
   srcname: hardware/virtualization/docker
   visiblename: docker
-  version: 29.10.1
+  version: 29.10.2
   origversion: null
   status: newest
   summary: Pack, ship and run any application as a lightweight container
@@ -295,7 +304,7 @@
   srcname: moby
   binname: moby
   visiblename: moby
-  version: 29.10.1
+  version: 29.10.2
   origversion: null
   status: newest
   summary: The open-source application container engine
@@ -309,7 +318,7 @@
   srcname: moby
   binname: moby-dbginfo
   visiblename: moby-dbginfo
-  version: 29.10.1
+  version: 29.10.2
   origversion: null
   status: newest
   summary: Debug symbols for moby
@@ -324,8 +333,8 @@
   srcname: moby
   binname: moby
   visiblename: moby
-  version: 29.10.1
-  origversion: 29.10.1_1
+  version: 29.10.2
+  origversion: 29.10.2_1
   status: newest
   summary: Container engine for the Docker ecosystem
   maintainers:
@@ -336,42 +345,12 @@
   subrepo: community
   srcname: docker
   visiblename: docker
-  version: 29.10.1
-  origversion: 29.10.1-1
+  version: 29.10.2
+  origversion: 29.10.2-1
   status: newest
-  summary: An open platform for distributed applications for developers and sysadmins
+  summary: Pack, ship and run any application as a lightweight container
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q96276695
-  visiblename: Moby
-  version: 29.10.1
-  origversion: null
-  status: newest
-  summary: open framework created by Docker to assemble specialized container systems
-  licenses:
-    - Apache License 2.0
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: docker.io
-  binnames:
-    - docker-doc
-    - docker.io
-    - golang-github-docker-docker-dev
-  visiblename: docker.io
-  version: 20.10.5
-  origversion: 20.10.5+dfsg1-1+deb11u2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - elboulangero@gmail.com
-    - onlyjob@debian.org
-    - paultag@debian.org
-    - tianon@debian.org
-    - tpot@hpe.com
-  categories:
-    - doc
-  vulnerable: true
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: docker.io
@@ -566,29 +545,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: docker.io
-  binnames:
-    - docker-cli
-    - docker-doc
-    - docker.io
-    - golang-github-docker-docker-dev
-  visiblename: docker.io
-  version: 26.1.5
-  origversion: 26.1.5+dfsg1-9+deb13u1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arnaudr@kali.org
-    - onlyjob@debian.org
-    - paultag@debian.org
-    - siretart@tauware.de
-    - tianon@debian.org
-    - tpot@hpe.com
-  categories:
-    - admin
-  vulnerable: true
 - repo: debian_12_backports
   subrepo: bookworm-backports/main
   srcname: docker.io
@@ -760,29 +716,6 @@
   version: 28.5.2
   origversion: 28.5.2+dfsg4-5
   status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arnaudr@kali.org
-    - onlyjob@debian.org
-    - paultag@debian.org
-    - siretart@tauware.de
-    - tianon@debian.org
-    - tpot@hpe.com
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: docker.io
-  binnames:
-    - docker.io
-    - docker-cli
-    - golang-github-docker-docker-dev
-    - docker-doc
-  visiblename: docker.io
-  version: 27.5.1
-  origversion: 27.5.1+dfsg4-1
-  status: legacy
   maintainers:
     - team+pkg-go@tracker.debian.org
     - arnaudr@kali.org
@@ -1334,6 +1267,50 @@
     - tpot@hpe.com
   categories:
     - misc
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: docker.io
+  binnames:
+    - docker-doc
+    - docker.io
+    - golang-github-docker-docker-dev
+  visiblename: docker.io
+  version: 20.10.5
+  origversion: 20.10.5+dfsg1-1+deb11u2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - elboulangero@gmail.com
+    - onlyjob@debian.org
+    - paultag@debian.org
+    - tianon@debian.org
+    - tpot@hpe.com
+  categories:
+    - doc
+  vulnerable: true
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: docker.io
+  binnames:
+    - docker-cli
+    - docker-doc
+    - docker.io
+    - golang-github-docker-docker-dev
+  visiblename: docker.io
+  version: 26.1.5
+  origversion: 26.1.5+dfsg1-9+deb13u1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arnaudr@kali.org
+    - onlyjob@debian.org
+    - paultag@debian.org
+    - siretart@tauware.de
+    - tianon@debian.org
+    - tpot@hpe.com
+  categories:
+    - admin
   vulnerable: true
 - repo: raspbian_oldstable
   subrepo: main
