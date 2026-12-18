@@ -14,11 +14,11 @@ x install moby
 
 ## Code insight
 
-Total: **2,496,795** lines of code across **11268** files in the top 5 languages.
+Total: **2,496,889** lines of code across **11268** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,013,144 | 386,799 | 284,198 | 10934 |
+| Go | 2,013,238 | 386,827 | 284,220 | 10934 |
 | Yaml | 417,406 | 1,435 | 8,606 | 69 |
 | AssemblyGAS | 34,701 | 2,155 | 3,965 | 94 |
 | Json | 9,061 | 0 | 2 | 50 |
@@ -43,39 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `docker-v29.10.2` (2026-12-10)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 72,391 · **Forks**: 19,278 · **Open issues**: 23,762 · **Contributors**: 2,378
+- **Stars**: 72,397 · **Forks**: 19,280 · **Open issues**: 23,765 · **Contributors**: 2,378
 
 ## Totals (cumulative)
 
-- **Releases**: 333 · **Merged PRs**: 23695 · **Open PRs**: 690 · **Closed issues**: 20429 · **Open issues**: 3333 · **Commits**: 59823
+- **Releases**: 333 · **Merged PRs**: 23697 · **Open PRs**: 692 · **Closed issues**: 20429 · **Open issues**: 3336 · **Commits**: 59827
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 122 | 68 | 9 | 34 | 241 |
-| last60d | 2026-10-18 | 11 | 264 | 101 | 21 | 55 | 592 |
-| 90d | 2026-09-18 | 20 | 419 | 131 | 40 | 74 | 903 |
-| last180d | 2026-06-20 | 36 | 870 | 227 | 93 | 168 | 2055 |
-| 360d | 2025-12-22 | 68 | 1526 | 307 | 212 | 221 | 3547 |
-| last720d | 2024-12-27 | 100 | 3159 | 407 | 543 | 457 | 8266 |
-
-## Distribution status
-
-Reported by **88** distros on [repology.org](https://repology.org/project/moby). **8** are ✅ on the latest upstream release, **63** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `28.5.2` | ⚠️ outdated |
-| Debian 14 | `28.5.2` | ⚠️ outdated |
-| Debian 13 | `26.1.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `27.5.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `20.10.25` | ⚠️ outdated |
-| Void | `29.10.2` | ✅ latest |
+| 30d | 2026-11-18 | 4 | 124 | 68 | 6 | 34 | 245 |
+| last60d | 2026-10-19 | 11 | 263 | 100 | 21 | 58 | 596 |
+| 90d | 2026-09-19 | 20 | 416 | 133 | 40 | 77 | 907 |
+| last180d | 2026-06-21 | 36 | 872 | 229 | 93 | 171 | 2059 |
+| 360d | 2025-12-23 | 68 | 1527 | 309 | 212 | 224 | 3551 |
+| last720d | 2024-12-28 | 100 | 3158 | 409 | 543 | 460 | 8270 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for moby lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:36:05Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:07:06Z._
