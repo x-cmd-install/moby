@@ -47,35 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 72,413 · **Forks**: 19,286 · **Open issues**: 23,770 · **Contributors**: 2,378
+- **Stars**: 72,427 · **Forks**: 19,285 · **Open issues**: 23,770 · **Contributors**: 2,378
 
 ## Totals (cumulative)
 
-- **Releases**: 333 · **Merged PRs**: 23710 · **Open PRs**: 687 · **Closed issues**: 20431 · **Open issues**: 3339 · **Commits**: 59870
+- **Releases**: 333 · **Merged PRs**: 23710 · **Open PRs**: 690 · **Closed issues**: 20431 · **Open issues**: 3339 · **Commits**: 59870
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 116 | 61 | 7 | 35 | 208 |
-| last60d | 2026-10-21 | 10 | 266 | 94 | 20 | 59 | 587 |
-| 90d | 2026-09-21 | 20 | 423 | 126 | 40 | 80 | 879 |
-| last180d | 2026-06-23 | 36 | 884 | 224 | 94 | 175 | 2069 |
-| 360d | 2025-12-25 | 68 | 1540 | 305 | 213 | 228 | 3587 |
-| last720d | 2024-12-30 | 100 | 3166 | 404 | 544 | 464 | 8310 |
-
-## Distribution status
-
-Reported by **88** distros on [repology.org](https://repology.org/project/moby). **11** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `28.5.2` | ⚠️ outdated |
-| Debian 14 | `28.5.2` | ⚠️ outdated |
-| Debian 13 | `26.1.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `27.5.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `20.10.25` | ⚠️ outdated |
-| Void | `29.10.2` | ✅ latest |
+| 30d | 2026-11-21 | 4 | 115 | 61 | 7 | 34 | 208 |
+| last60d | 2026-10-22 | 10 | 263 | 97 | 20 | 57 | 587 |
+| 90d | 2026-09-22 | 20 | 412 | 128 | 40 | 79 | 879 |
+| last180d | 2026-06-24 | 36 | 874 | 227 | 93 | 173 | 2069 |
+| 360d | 2025-12-26 | 68 | 1534 | 308 | 213 | 228 | 3587 |
+| last720d | 2024-12-31 | 100 | 3163 | 407 | 543 | 464 | 8308 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for moby lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:52:31Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:21:18Z._
