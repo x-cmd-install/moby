@@ -14,11 +14,11 @@ x install moby
 
 ## Code insight
 
-Total: **2,498,503** lines of code across **11276** files in the top 5 languages.
+Total: **2,498,558** lines of code across **11276** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,014,879 | 387,258 | 284,394 | 10944 |
+| Go | 2,014,934 | 387,261 | 284,403 | 10944 |
 | Yaml | 417,406 | 1,435 | 8,606 | 69 |
 | AssemblyGAS | 34,701 | 2,155 | 3,965 | 94 |
 | Json | 9,061 | 0 | 2 | 50 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `docker-v29.10.2` (2026-12-10)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 72,483 · **Forks**: 19,195 · **Open issues**: 23,781 · **Contributors**: 2,379
+- **Stars**: 72,499 · **Forks**: 19,192 · **Open issues**: 23,781 · **Contributors**: 2,380
 
 ## Totals (cumulative)
 
-- **Releases**: 333 · **Merged PRs**: 23717 · **Open PRs**: 691 · **Closed issues**: 20432 · **Open issues**: 3349 · **Commits**: 59885
+- **Releases**: 333 · **Merged PRs**: 23719 · **Open PRs**: 694 · **Closed issues**: 20433 · **Open issues**: 3348 · **Commits**: 59889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 99 | 55 | 7 | 39 | 223 |
-| last60d | 2026-10-26 | 10 | 257 | 90 | 20 | 66 | 602 |
-| 90d | 2026-09-26 | 20 | 401 | 126 | 40 | 87 | 894 |
-| last180d | 2026-06-28 | 35 | 873 | 223 | 92 | 179 | 2084 |
-| 360d | 2025-12-30 | 68 | 1540 | 308 | 212 | 237 | 3602 |
-| last720d | 2025-01-04 | 100 | 3141 | 408 | 540 | 473 | 8249 |
+| 30d | 2026-11-26 | 3 | 100 | 58 | 8 | 38 | 227 |
+| last60d | 2026-10-27 | 10 | 249 | 92 | 21 | 65 | 606 |
+| 90d | 2026-09-27 | 20 | 400 | 129 | 40 | 85 | 898 |
+| last180d | 2026-06-29 | 35 | 872 | 226 | 93 | 177 | 2088 |
+| 360d | 2025-12-31 | 68 | 1542 | 311 | 213 | 236 | 3606 |
+| last720d | 2025-01-05 | 100 | 3143 | 411 | 541 | 472 | 8250 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for moby lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:48:06Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:46:39Z._
