@@ -169,6 +169,15 @@
   status: outdated
   maintainers:
     - prathamin@proton.me
+- repo: gnuguix
+  srcname: docker
+  binname: docker
+  visiblename: docker
+  version: 20.10.27
+  origversion: null
+  status: outdated
+  summary: Container component library and daemon
+  vulnerable: true
 - repo: liguros_develop
   srcname: app-containers/docker
   visiblename: app-containers/docker
@@ -452,15 +461,6 @@
   maintainers:
     - jaeger@crux.ninja
   vulnerable: true
-- repo: gnuguix
-  srcname: docker
-  binname: docker
-  visiblename: docker
-  version: 20.10.27
-  origversion: null
-  status: outdated
-  summary: Container component library and daemon
-  vulnerable: true
 - repo: debian_11
   subrepo: bullseye-security/main
   srcname: docker.io
@@ -477,29 +477,6 @@
     - elboulangero@gmail.com
     - onlyjob@debian.org
     - paultag@debian.org
-    - tianon@debian.org
-    - tpot@hpe.com
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: docker.io
-  binnames:
-    - docker.io
-    - docker-cli
-    - golang-github-docker-docker-dev
-    - docker-doc
-  visiblename: docker.io
-  version: 26.1.5
-  origversion: 26.1.5+dfsg1-9+deb13u1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arnaudr@kali.org
-    - onlyjob@debian.org
-    - paultag@debian.org
-    - siretart@tauware.de
     - tianon@debian.org
     - tpot@hpe.com
   categories:
@@ -568,6 +545,27 @@
   categories:
     - misc
   vulnerable: true
+- repo: debian_12
+  subrepo: bookworm-security/main
+  srcname: docker.io
+  binnames:
+    - docker.io
+    - golang-github-docker-docker-dev
+    - docker-doc
+  visiblename: docker.io
+  version: 20.10.24
+  origversion: 20.10.24+dfsg1-1+deb12u2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arnaudr@kali.org
+    - onlyjob@debian.org
+    - paultag@debian.org
+    - tianon@debian.org
+    - tpot@hpe.com
+  categories:
+    - misc
+  vulnerable: true
 - repo: debian_12_backports
   subrepo: bookworm-backports/main
   srcname: docker.io
@@ -584,29 +582,6 @@
     - arnaudr@kali.org
     - onlyjob@debian.org
     - paultag@debian.org
-    - tianon@debian.org
-    - tpot@hpe.com
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_13
-  subrepo: trixie-security/main
-  srcname: docker.io
-  binnames:
-    - docker.io
-    - docker-cli
-    - golang-github-docker-docker-dev
-    - docker-doc
-  visiblename: docker.io
-  version: 26.1.5
-  origversion: 26.1.5+dfsg1-9+deb13u1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arnaudr@kali.org
-    - onlyjob@debian.org
-    - paultag@debian.org
-    - siretart@tauware.de
     - tianon@debian.org
     - tpot@hpe.com
   categories:
@@ -657,6 +632,43 @@
     - tpot@hpe.com
   categories:
     - misc
+  vulnerable: true
+- repo: debian_13
+  subrepo: trixie-security/main
+  srcname: docker.io
+  binnames:
+    - docker.io
+    - docker-cli
+    - golang-github-docker-docker-dev
+    - docker-doc
+  visiblename: docker.io
+  version: 26.1.5
+  origversion: 26.1.5+dfsg1-9+deb13u1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arnaudr@kali.org
+    - onlyjob@debian.org
+    - paultag@debian.org
+    - siretart@tauware.de
+    - tianon@debian.org
+    - tpot@hpe.com
+  categories:
+    - misc
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-containers/docker
+  visiblename: app-containers/docker
+  version: 28.0.4
+  origversion: null
+  status: legacy
+  summary: The core functions you need to create Docker images and run Docker containers
+  maintainers:
+    - williamh@gentoo.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - app-containers
   vulnerable: true
 - repo: debian_14
   subrepo: forky/main
@@ -996,20 +1008,6 @@
 - repo: liguros_stable
   srcname: app-containers/docker
   visiblename: app-containers/docker
-  version: 28.0.4
-  origversion: null
-  status: legacy
-  summary: The core functions you need to create Docker images and run Docker containers
-  maintainers:
-    - williamh@gentoo.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - app-containers
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-containers/docker
-  visiblename: app-containers/docker
   version: 28.0.1
   origversion: null
   status: legacy
@@ -1048,6 +1046,20 @@
     - Apache-2.0
   categories:
     - app-containers
+  vulnerable: true
+- repo: openkylin_2_0
+  subrepo: nile/main
+  srcname: docker.io
+  binnames:
+    - golang-github-docker-docker-dev
+  visiblename: docker.io
+  version: 20.10.25
+  origversion: 20.10.25+dfsg1-ok4
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - admin
   vulnerable: true
 - repo: liguros_develop
   srcname: app-containers/docker
@@ -1118,20 +1130,6 @@
     - Unspecified
   vulnerable: true
 - repo: openkylin_2_0
-  subrepo: nile/main
-  srcname: docker.io
-  binnames:
-    - golang-github-docker-docker-dev
-  visiblename: docker.io
-  version: 20.10.25
-  origversion: 20.10.25+dfsg1-ok4
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - admin
-  vulnerable: true
-- repo: openkylin_2_0
   subrepo: nile-proposed/main
   srcname: docker.io
   binnames:
@@ -1172,6 +1170,27 @@
     - packaging@lists.openkylin.top
   categories:
     - admin
+  vulnerable: true
+- repo: pardus_21
+  subrepo: updates/main
+  srcname: docker.io
+  binnames:
+    - docker.io
+    - golang-github-docker-docker-dev
+    - docker-doc
+  visiblename: docker.io
+  version: 20.10.5
+  origversion: 20.10.5+dfsg1-1+deb11u4
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - elboulangero@gmail.com
+    - onlyjob@debian.org
+    - paultag@debian.org
+    - tianon@debian.org
+    - tpot@hpe.com
+  categories:
+    - misc
   vulnerable: true
 - repo: pardus_21
   subrepo: main
@@ -1215,29 +1234,31 @@
   categories:
     - misc
   vulnerable: true
-- repo: pardus_21
-  subrepo: updates/main
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: docker.io
   binnames:
     - docker.io
+    - docker-cli
     - golang-github-docker-docker-dev
     - docker-doc
   visiblename: docker.io
-  version: 20.10.5
-  origversion: 20.10.5+dfsg1-1+deb11u4
+  version: 26.1.5
+  origversion: 26.1.5+dfsg1-9+deb13u1
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
-    - elboulangero@gmail.com
+    - arnaudr@kali.org
     - onlyjob@debian.org
     - paultag@debian.org
+    - siretart@tauware.de
     - tianon@debian.org
     - tpot@hpe.com
   categories:
     - misc
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: docker.io
   binnames:
     - docker.io
@@ -1312,7 +1333,7 @@
     - docker-doc
   visiblename: docker.io
   version: 20.10.24
-  origversion: 20.10.24+dfsg1-1+deb12u1
+  origversion: 20.10.24+dfsg1-1+deb12u2
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
